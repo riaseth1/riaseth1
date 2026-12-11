@@ -8,6 +8,7 @@
 
 <br><br>
 
+<b><a href="https://github.com/riaseth1/AgentOps">AgentOps</a></b> · a live dashboard built for NVIDIA that tracks fleets of AI agents<br>
 <b><a href="https://github.com/riaseth1/Waypoint">Waypoint</a></b> · a team of AI agents that watches international students' visa deadlines (<a href="https://waypoint-5o4r.onrender.com">live</a>)<br>
 <b><a href="https://github.com/riaseth1/Lowball">Lowball</a></b> · a negotiation AI for manufacturers that remembers every customer <br>
 <b><a href="https://github.com/riaseth1/Lifeboat">Lifeboat</a></b> · an AI agent that responds to security incidents<br>
